@@ -105,12 +105,18 @@
   <link rel="stylesheet" href="assets/fonts/onest.css">
   <link rel="stylesheet" href="assets/fonts/mono.css">
   <link rel="stylesheet" href="assets/app.css">
-  <link rel="stylesheet" href="assets/fa/css/all.min.css">
   <link rel="stylesheet" href="assets/art-design.css">
   <link rel="stylesheet" href="assets/premium.css">
   <link rel="stylesheet" href="assets/theme-i18n.css?v=20260805lift">
   <link rel="stylesheet" href="assets/krv-lift.css?v=20260825aiready">
 <link rel="stylesheet" href="assets/krv-bundle.css?v=20261113tap1">
+<style>
+/* Inline SVG icons (replaces Font Awesome) */
+.krv-ico { width: 1.15rem; height: 1.15rem; display: inline-block; vertical-align: -0.125em; fill: currentColor; flex-shrink: 0; }
+li .krv-ico { width: 0.95rem; height: 0.95rem; opacity: 0.95; }
+a .krv-ico.krv-ico--cta { width: 0.9rem; height: 0.9rem; transition: transform 0.2s cubic-bezier(0.22,1,0.36,1); }
+a:hover .krv-ico.krv-ico--cta { transform: translateX(3px); }
+</style>
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -494,21 +500,21 @@
     <div class="grid krv-asym-grid md:grid-cols-3 gap-5">
       <div class="krv-reveal bg-white p-6 md:p-7 rounded-3xl border border-slate-200 hover:shadow-sm transition-all" data-reveal-delay="1">
         <div class="w-12 h-12 bg-krv-soft text-krv rounded-2xl flex items-center justify-center mb-6">
-          <i class="fa-solid fa-gauge-high"></i>
+          <svg class="krv-ico" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path d="M0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256zM288 96a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM256 416c35.3 0 64-28.7 64-64c0-17.4-6.9-33.1-18.1-44.6L366 161.7c5.3-12.1-.2-26.3-12.3-31.6s-26.3 .2-31.6 12.3L257.9 288c-.6 0-1.3 0-1.9 0c-35.3 0-64 28.7-64 64s28.7 64 64 64zM176 144a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM96 288a32 32 0 1 0 0-64 32 32 0 1 0 0 64zm352-32a32 32 0 1 0 -64 0 32 32 0 1 0 64 0z"/></svg>
         </div>
         <h3 class="font-semibold text-xl">Скорость</h3>
         <p class="mt-3 text-slate-600">Статика без лишнего PHP/плагинов. Быстрый first paint важен и для людей, и для рекламы.</p>
       </div>
       <div class="krv-reveal bg-white p-6 md:p-7 rounded-3xl border border-slate-200 hover:shadow-sm transition-all" data-reveal-delay="2">
         <div class="w-12 h-12 bg-krv-soft text-krv rounded-2xl flex items-center justify-center mb-6">
-          <i class="fa-solid fa-mobile-screen"></i>
+          <svg class="krv-ico" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path d="M16 64C16 28.7 44.7 0 80 0H304c35.3 0 64 28.7 64 64V448c0 35.3-28.7 64-64 64H80c-35.3 0-64-28.7-64-64V64zM144 448c0 8.8 7.2 16 16 16h64c8.8 0 16-7.2 16-16s-7.2-16-16-16H160c-8.8 0-16 7.2-16 16zM304 64H80V384H304V64z"/></svg>
         </div>
         <h3 class="font-semibold text-xl">Мобильный first</h3>
         <p class="mt-3 text-slate-600">Адаптив, крупные CTA, удобная навигация по секциям. Большинство трафика идёт с телефона.</p>
       </div>
       <div class="krv-reveal bg-white p-6 md:p-7 rounded-3xl border border-slate-200 hover:shadow-sm transition-all" data-reveal-delay="3">
         <div class="w-12 h-12 bg-krv-soft text-krv rounded-2xl flex items-center justify-center mb-6">
-          <i class="fa-solid fa-magnifying-glass-chart"></i>
+          <svg class="krv-ico" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zm-312 8v64c0 13.3 10.7 24 24 24s24-10.7 24-24l0-64c0-13.3-10.7-24-24-24s-24 10.7-24 24zm80-96V280c0 13.3 10.7 24 24 24s24-10.7 24-24V120c0-13.3-10.7-24-24-24s-24 10.7-24 24zm80 64v96c0 13.3 10.7 24 24 24s24-10.7 24-24V184c0-13.3-10.7-24-24-24s-24 10.7-24 24z"/></svg>
         </div>
         <h3 class="font-semibold text-xl">SEO и разметка</h3>
         <p class="mt-3 text-slate-600">Canonical, Open Graph, sitemap, JSON-LD, robots, llms.txt: база для поиска и превью в мессенджерах.</p>
@@ -585,10 +591,10 @@
           <div class="text-xs text-emerald-600 mt-1">Быстрый старт под услугу</div>
         </div>
         <ul class="mt-5 space-y-3 text-sm flex-1">
-          <li class="flex gap-x-3"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> 4-6 смысловых блоков</li>
-          <li class="flex gap-x-3"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Адаптив + базовая SEO-разметка</li>
-          <li class="flex gap-x-3"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Форма / ссылки на контакты</li>
-          <li class="flex gap-x-3"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Деплой на хостинг</li>
+          <li class="flex gap-x-3"><svg class="krv-ico text-emerald-500 mt-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg> 4-6 смысловых блоков</li>
+          <li class="flex gap-x-3"><svg class="krv-ico text-emerald-500 mt-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg> Адаптив + базовая SEO-разметка</li>
+          <li class="flex gap-x-3"><svg class="krv-ico text-emerald-500 mt-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg> Форма / ссылки на контакты</li>
+          <li class="flex gap-x-3"><svg class="krv-ico text-emerald-500 mt-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg> Деплой на хостинг</li>
         </ul>
         <a href="#brief"
            class="mt-5 block text-center bg-krv shadow-krv-cta hover:bg-krv-dark transition-colors text-white font-semibold py-3.5 rounded-2xl">
@@ -608,10 +614,10 @@
           <div class="text-xs text-emerald-600 mt-1">Как agnks.ru и event-лендинги</div>
         </div>
         <ul class="mt-5 space-y-3 text-sm flex-1">
-          <li class="flex gap-x-3"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Полная структура: оффер, кейсы, цены, FAQ</li>
-          <li class="flex gap-x-3"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> OG, sitemap, JSON-LD, PWA, privacy</li>
-          <li class="flex gap-x-3"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Тема день/ночь, cookie, аналитика</li>
-          <li class="flex gap-x-3"><i class="fa-solid fa-check text-emerald-500 mt-1"></i> Деплой + SSL + базовая доводка</li>
+          <li class="flex gap-x-3"><svg class="krv-ico text-emerald-500 mt-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg> Полная структура: оффер, кейсы, цены, FAQ</li>
+          <li class="flex gap-x-3"><svg class="krv-ico text-emerald-500 mt-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg> OG, sitemap, JSON-LD, PWA, privacy</li>
+          <li class="flex gap-x-3"><svg class="krv-ico text-emerald-500 mt-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg> Тема день/ночь, cookie, аналитика</li>
+          <li class="flex gap-x-3"><svg class="krv-ico text-emerald-500 mt-1" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg> Деплой + SSL + базовая доводка</li>
         </ul>
         <a href="#brief" data-krv-package="full"
            class="mt-5 block text-center bg-krv hover:bg-krv-dark transition-colors text-white font-semibold py-3.5 rounded-2xl">
@@ -694,7 +700,7 @@
       </div>
       <div class="mt-5 md:mt-6">
         <a href="#brief"
-           class="inline-flex items-center justify-center gap-x-3 bg-white text-slate-900 hover:bg-slate-100 transition-all font-semibold px-8 md:px-10 min-h-14 py-3.5 rounded-3xl text-base md:text-lg w-full sm:w-auto">Заказать лендинг<i class="fa-solid fa-arrow-right"></i></a>
+           class="inline-flex items-center justify-center gap-x-3 bg-white text-slate-900 hover:bg-slate-100 transition-all font-semibold px-8 md:px-10 min-h-14 py-3.5 rounded-3xl text-base md:text-lg w-full sm:w-auto">Заказать лендинг<svg class="krv-ico krv-ico--cta" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a>
         
       </div>
     </div>
